@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides weather forecast and alert information for US locations. Referenced these [docs](https://modelcontextprotocol.io/docs/develop/build-server#python).
 
+<a href="https://glama.ai/mcp/servers/@penguyen72/python-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@penguyen72/python-mcp/badge" alt="Weather Server MCP server" />
+</a>
+
 ## Features
 
 - **Weather Forecasts**: Get detailed weather forecasts for any location using latitude/longitude coordinates
